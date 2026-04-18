@@ -38,5 +38,5 @@ I am a **Full Stack Developer** focused on building high-performance application
 ---
 
 ### 📫 Let's Connect
-- 💼 [LinkedIn](https://www.linkedin.com/in/KENDI-LINKINIZ)
-- 📧 [Email](mailto:E-POSTANIZ@email.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/muhammet-furkan-y%C4%B1lg%C4%B1n-2237332b5/)
+- 📧 [Email](m.furkanyilgin@hotmail.com)
