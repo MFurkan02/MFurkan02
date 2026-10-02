@@ -1,4 +1,4 @@
-# Hi there, I'm Muhammet Furkan! 👋
+# Hi there, I'm Muhammet Furkan Yılgın! 
 
 I am a Computer Engineering graduate interested in backend development, microservices architecture, software testing, artificial intelligence, and game development.
 
@@ -10,56 +10,56 @@ I enjoy building scalable backend systems with Java and Spring Boot, developing 
 #### 💻 Programming Languages
 - ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
 - ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-- ![C#](https://img.shields.io/badge/C#-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+- ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
 - ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 - ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 
 ### 🚀 Backend & Frameworks
 
-**☕ Java**
+**☕ Java**<br>
 `Spring Boot` `Spring Data JPA` `Spring Cloud` `Spring Security`
 
-**🐍 Python**
+**🐍 Python**<br>
 `Flask`
 
-**🏗️ Architecture**
+**🏗️ Architecture**<br>
 `Microservices` `RESTful APIs`
 
-**🔐 Security**
+**🔐 Security**<br>
 `OAuth2` `JWT` `Keycloak`
 
-**📨 Messaging**
+**📨 Messaging**<br>
 `RabbitMQ`
 
 ### 🎮 Game Development
 
-**🎯 Engine**
+**🎯 Engine**<br>
 `Unity`
 
-**💻 Programming**
+**💻 Programming**<br>
 `C#` `Object-Oriented Programming`
 
-**🧩 Game Systems**
+**🧩 Game Systems**<br>
 `JSON-based Level Systems` `Game Mechanics & Algorithms`
 
 ### 🤖 AI & Computer Vision
 
-**🧠 AI & LLM**
+**🧠 AI & LLM**<br>
 `Google Gemini` `RAG (Retrieval-Augmented Generation)`
 
-**👁️ Computer Vision**
+**👁️ Computer Vision**<br>
 `OpenCV` `Roboflow` `SIFT / ORB` `Computer Vision`
 
 ### 🧪 Test Automation
 
-**🌐 Web & Mobile**
+**🌐 Web & Mobile**<br>
 `Selenium WebDriver` `Appium`
 
-**⚙️ Framework & Methodology**
+**⚙️ Framework & Methodology**<br>
 `Gauge` `Page Object Model (POM)` `BDD`
 
-**✅ Testing**
+**✅ Testing**<br>
 `End-to-End Testing`
 
 
